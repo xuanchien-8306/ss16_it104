@@ -1,0 +1,54 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    background-color: #323234;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button{
+    border: 1px solid #323234;
+    border-radius: 8px;
+    width: 100px;
+    height: 25px;
+    color: black;
+}
+
+.btn-Primary{
+    background-color: #0d6efd;
+}
+
+.btn-Secondary{
+    background-color: #6c757d;
+}
+.btn-Success{
+    background-color: #198754;
+}
+.btn-Warning{
+    background-color: #ffc107;
+}
+.btn-Danger{
+    background-color: #dc3545;
+}
+.btn-Info{
+    background-color: #0dcaf0;
+}
+.btn-Light{
+    background-color: #f8f9fa;
+}
+.btn-Dark{
+    background-color: #212529;
+}
+.btn-Link{
+    background: none;
+    text-decoration: underline;
+    color:#3a537d;
+}
+
+
+
+
+
+
